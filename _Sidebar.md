@@ -1,1 +1,1 @@
-# MindForger documentation
+### MindForger documentation
