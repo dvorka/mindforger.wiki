@@ -1,4 +1,3 @@
-# History <!-- Metadata: type: Outline; created: 2018-02-23 10:56:27; reads: 188; read: 2020-04-19 20:25:18; revision: 188; modified: 2020-04-19 20:25:18; importance: 1/5; urgency: 1/5; -->
 [Donald Knuth](https://cs.wikipedia.org/wiki/Donald_Ervin_Knuth) implemented [TeX](https://en.wikipedia.org/wiki/TeX) because he was not satified with existing typesetting systems and he wanted to write beautiful research articles and books.
 
 [Linux Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) implemented [Git](https://en.wikipedia.org/wiki/Git) because he was not satisfied with existing version-control systems and he wanted to efficiently maintain
