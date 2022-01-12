@@ -1,3 +1,3 @@
 ### MindForger documentation
 
-[History](history.md)
+[History](History.md)
