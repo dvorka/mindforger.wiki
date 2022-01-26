@@ -12,7 +12,7 @@
     - .
     - Windows
 * Configuration
-* [History](History.md)
+* [History](History)
 * FAQ
 * Tutorials
     - Video: [Getting started with MindForger](https://www.youtube.com/watch?v=PlW2e1X3O-I)
