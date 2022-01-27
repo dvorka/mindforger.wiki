@@ -13,7 +13,7 @@
     - Windows
 * Configuration
 * [History](History)
-* FAQ
+* Releases
 * Tutorials
     - Video: [Getting started with MindForger](https://www.youtube.com/watch?v=PlW2e1X3O-I)
 
@@ -90,7 +90,7 @@
 
 <!-- wiki file -->
 **Frequently Asked Questions**
-* [FAQs](FAQs.md)
+* [FAQs](FAQs)
 
 <!-- wiki file -->
 **Developer documentation**: 
