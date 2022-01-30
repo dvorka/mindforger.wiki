@@ -6,7 +6,7 @@
 **Getting started**:
 
 * Why MindForger?
-    - Presentation: [Thinking notebook tenets](https://prezi.com/view/pMJ7bmdpTYDBi7nMKFdU/)
+    - Presentation: [Thinking notebook](https://prezi.com/view/pMJ7bmdpTYDBi7nMKFdU/)
 * Installation
     - macOS
     - .
