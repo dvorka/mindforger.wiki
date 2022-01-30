@@ -1,39 +1,38 @@
 Install:
 
-* [macOS](#macos-)
-* [Windows](#windows-)
-* [Ubuntu](#ubuntu-)
-* [Debian](#debian-)
-* [Fedora](#fedora-)
-* [FreeBSD](#freebsd-)
-* [Arch Linux](#arch-linux-)
+* [macOS](#macos)
+* [Windows](#windows)
+* [Ubuntu](#ubuntu)
+* [Debian](#debian)
+* [Fedora](#fedora)
+* [FreeBSD](#freebsd)
+* [Arch Linux](#arch-linux)
 * [NixOS](#nixos-)
-* [openSUSE](#opensuse-)
-* [WSL](#wsl-)
+* [openSUSE](#opensuse)
+* [WSL](#wsl)
 
 Build:
 
-* [build on macOS](#build-on-macos-)
-* [build on Windows](#build-on-windows-)
-* [build on Ubuntu](#build-on-ubuntu-)
-* [build on Debian](#build-on-debian-)
-* [build on Fedora](#build-on-fedora-)
-* [build on Gentoo](#build-on-gentoo-)
-* [build on NixOS](#build-on-nixos-)
-* [build on WSL](#build-on-wsl-)
+* [build on macOS](#build-on-macos)
+* [build on Windows](#build-on-windows)
+* [build on Ubuntu](#build-on-ubuntu)
+* [build on Debian](#build-on-debian)
+* [build on Fedora](#build-on-fedora)
+* [build on Gentoo](#build-on-gentoo)
+* [build on NixOS](#build-on-nixos)
+* [build on WSL](#build-on-wsl)
 
 Docker:
 
-* [build and run container](#build-and-run-in-container-)
+* [build and run container](#build-and-run-in-container)
 
 Tarball:
 
 * [download tarball](https://github.com/dvorka/mindforger/releases)
-
-> _Unfortunately links above must have trailing '-' to workaround GitHub MD to HTML rendering bug. Therefore these links are broken in Markdown editors (including MF)._
 # Install a package
 Install MindForger using a package.
 
+If your operating system or distribution is not listed below, then check [packages repository](https://pkgs.org/search/?q=mindforger]) for Linux and Unix.
 ## macOS
 Install MindForger on macOS either using `brew` or by downloading `.dmg`.
 
@@ -750,9 +749,11 @@ docker start $(cat ~/.mindforger.docker)
 
 Check also https://github.com/dvorka/mindforger/tree/master/build/docker for handy scripts.
 
-# Spell check
+# Configure
+Configure MindForger.
+## Spell check
 MindForger's **spell check** implementation is based on [Hunspell](https://github.com/hunspell/hunspell).
-## Spell check configuration on Linux
+### Spell check configuration on Linux
 Install [Hunspell](https://github.com/hunspell/hunspell):
 
 ```
@@ -772,7 +773,7 @@ hunspell -D
 ```
 * copy downloaded (`.dict` and `.aff`) vocabulary files to one of 
   the directories on Hunspell's search path e.g. `/usr/share/hunspell`
-## Spell check configuration on Windows
+### Spell check configuration on Windows
 [Hunspell](https://github.com/hunspell/hunspell) is included
 in MindForger executable, therefore it does not have to be installed.
 
@@ -790,3 +791,25 @@ C:\Users\<profile>\dictionaries
 C:\Users\<profile>\Local Settings\dictionaries
 C:\Users\<profile>\AppData\Local\dictionaries
 ```
+# Nightly builds
+Nightly builds:
+
+* [macOS .dmg nightly](https://github.com/dvorka/mindforger/actions)
+* [Windows installer nightly](https://ci.appveyor.com/project/dvorka/mindforger/build/artifacts)
+* [tarball nightly](https://github.com/dvorka/mindforger/actions/workflows/build_ubuntu.yml)
+# Releases
+MindForger releases:
+  
+* [1.53.0](https://github.com/dvorka/mindforger/releases/tag/1.53.0): Spell check
+* [1.52.0](https://github.com/dvorka/mindforger/releases/tag/1.52.0): Autolinking
+* [1.51.0](https://github.com/dvorka/mindforger/releases/tag/1.51.0): Live preview
+* [1.50.0](https://github.com/dvorka/mindforger/releases/tag/1.50.0): Dashboard, Link Completion, Image Drag&Drop, FTS
+* [1.49.0](https://github.com/dvorka/mindforger/releases/tag/1.49.0): Microsoft Windows and GitHub Flavored Markdown
+* [1.48.0](https://github.com/dvorka/mindforger/releases/tag/1.48.0): CSV export and MathJax Menu
+* [1.47.0](https://github.com/dvorka/mindforger/releases/tag/1.47.0): Knowledge Graph Navigator
+* [1.46.0](https://github.com/dvorka/mindforger/releases/tag/1.46.0): Standard Terminology and Toolbar
+* [1.43.0](https://github.com/dvorka/mindforger/releases/tag/1.43.0): Eisenhower Matrix, Tags View and Recent Notes
+* [1.42.0](https://github.com/dvorka/mindforger/releases/tag/1.42.0): Initial Release
+## Changelog
+See per-release [changelog](https://raw.githubusercontent.com/dvorka/mindforger/master/Changelog) for more details.
+

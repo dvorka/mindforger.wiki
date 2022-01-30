@@ -5,9 +5,12 @@
 <!-- wiki file -->
 **Getting started**:
 
-* Why MindForger?
-    - Presentation: [Thinking notebook](https://prezi.com/view/pMJ7bmdpTYDBi7nMKFdU/)
-* Vision
+* [Why MindForger?](Getting-started#why-mindforger)
+    - [Unique](Getting-started#unique)
+    - [Inspired by human mind](Getting-started#inspired-by-human-mind)
+    - [Open, free and fast](Getting-started#open--free-and-fast)
+* Presentations: 
+    - Prezi: [Thinking notebook](https://prezi.com/view/pMJ7bmdpTYDBi7nMKFdU/)
 * Tutorials
     - Video: [Getting started](https://www.youtube.com/watch?v=PlW2e1X3O-I)
     - Video: [First steps](https://www.youtube.com/watch?v=UR49y3uNurs)
@@ -16,31 +19,42 @@
 	- [MindRaider](History#mindraider)
 	- [Coaching Notebook](History#coaching-notebook)
 	- [MindForger](History#mindforger)
-* In the news
-* Bugs and feature requests
+* [In the news](Getting-started#in-the-news)
+* [Bugs and feature requests](Getting-started#bugs-and-feature-requests)
+* [Community](Getting-started#community)
 
 <!-- wiki file -->
 **Installation**:
 
 * [Installation](Installation)
     - [macOS](Installation#macos)
-    - .
-    - Windows
-* Build
+    - [Windows](Installation#windows)
+    - [Ubuntu](Installation#ubuntu)
+    - [Debian](Installation#debian)
+    - [Fedora](Installation#fedora)
+    - [FreeBSD](Installation#freebsd)
+    - [Arch Linux](Installation#arch-linux)
+    - [NixOS](Installation#nixos)
+    - [openSUSE](Installation#opensuse)
+    - [WSL](Installation#wsl)
+* [Build](Installation#build-from-source-code)
     - [Build on macOS](Installation#build-on-macos)
-    - .
-    - Windows
-* Configure
-    - Spell check
-* Nightly builds
-    - macOS .dmg
-	- Windows installer
-	- Tarball
-* Releases
-
+    - [Build on Windows](Installation#build-on-windows)
+    - [Build on Ubuntu](Installation#build-on-ubuntu)
+    - [Build on Debian](Installation#build-on-debian)
+    - [Build on Fedora](Installation#build-on-fedora)
+    - [Build on Gentoo](Installation#build-on-gentoo)
+    - [Build on NixOS](Installation#build-on-nixos)
+    - [Build on WSL](Installation#build-on-wsl)
+    - [Build and run Docker](Installation#docker)
+* [Configure](Installation#configure)
+    - [Spell check](Installation#spell-check)
+* [Nightly builds](Installation#nightly-builds)
+* [Releases](Installation#releases)
+    - [Changelog](Installation#changelog)
 
 <!-- wiki file -->
-**Features**:
+**User documentation**:
 
 * Basics
     * Markdown document
