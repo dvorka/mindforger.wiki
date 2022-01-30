@@ -26,7 +26,7 @@
 <!-- wiki file -->
 **Installation**:
 
-* [Installation](Installation)
+* [Install](Installation)
     - [macOS](Installation#macos)
     - [Windows](Installation#windows)
     - [Ubuntu](Installation#ubuntu)
