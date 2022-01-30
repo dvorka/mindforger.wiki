@@ -1,4 +1,4 @@
-# MindForger documentation <!-- Metadata: type: Outline; created: 2022-01-27 08:45:44; reads: 31; read: 2022-01-30 15:52:17; revision: 31; modified: 2022-01-30 15:52:17; importance: 0/5; urgency: 0/5; -->
+# Table of Contents <!-- Metadata: type: Outline; created: 2022-01-27 08:45:44; reads: 41; read: 2022-01-30 16:03:56; revision: 41; modified: 2022-01-30 16:03:56; importance: 0/5; urgency: 0/5; -->
 
 <!-- Hint: links must NOT have .md extension as with .md is shown source of the page -->
 
@@ -12,7 +12,7 @@
     - Video: [Getting started](https://www.youtube.com/watch?v=PlW2e1X3O-I)
     - Video: [First steps](https://www.youtube.com/watch?v=UR49y3uNurs)
 * [History](History)
-    - [RDF Spiders](History.md#rdf-spiders)
+    - [RDF Spiders](History#rdf-spiders)
 	- [MindRaider](History.md#mindraider)
 	- [Coaching Notebook](History.md#coaching-notebook)
 	- [MindForger](History.md#mindforger)
