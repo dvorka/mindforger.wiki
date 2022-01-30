@@ -1,4 +1,4 @@
-# MindForger Documentation <!-- Metadata: type: Note; created: 2022-01-30 08:59:13; reads: 13; read: 2022-01-30 15:55:34; revision: 10; modified: 2022-01-30 15:55:34; -->
+# MindForger Documentation
 ![MindForger](screenshot.tayr.png)
 
 Are you **drowning** in **information**, but starving for knowledge?

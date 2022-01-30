@@ -1,5 +1,5 @@
 
-# Community <!-- Metadata: type: Note; created: 2022-01-27 08:59:12; reads: 6; read: 2022-01-27 09:00:15; revision: 6; modified: 2022-01-27 09:00:15; -->
+# Community
 Follow @mindforger on:
 
 * GitHub
@@ -7,7 +7,7 @@ Follow @mindforger on:
 * YouTube
 * Facebook
 * Google Groups
-# Releases <!-- Metadata: type: Note; created: 2022-01-27 08:46:17; reads: 7; read: 2022-01-27 08:49:44; revision: 6; modified: 2022-01-27 08:49:44; -->
+# Releases
 MindForger releases:
   
 * [1.53.0](https://github.com/dvorka/mindforger/releases/tag/1.53.0): Spell check

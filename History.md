@@ -17,7 +17,7 @@ title screenshot has been based on Eddie character from [Venom](https://www.imdb
 tool. Therefore it has relatively long history - it is successor of
 [RDF Spiders](#rdf-spiders), [MindRaider](#mindraider) and [Coaching Notebook](#coaching-notebook). Actually it's a bit more 
 complicated...
-# RDF Spiders <!-- Metadata: type: Note; created: 2018-03-18 09:12:54; reads: 43; read: 2020-04-19 20:24:29; revision: 36; modified: 2018-05-10 12:48:36; -->
+# RDF Spiders
 ![RDF Spiders](History.spiders.jpg)
 
 [RDF Spiders](http://mindraider.sourceforge.net/gallery/mindraider-incubator/index.html) was 
@@ -29,7 +29,7 @@ RDF runtime interoperable with other Semantic Web applications.
 It required good knowledge of RDF which limited 
 number of potential users. This is why I decided to implement more user friendly 
 [MindRaider](#mindraider).
-# MindRaider <!-- Metadata: type: Note; created: 2018-03-18 09:12:59; reads: 21; read: 2020-04-19 20:25:18; revision: 5; modified: 2020-04-19 20:25:18; -->
+# MindRaider
 ![MindRaider](History.mr.jpg)
 
 [MindRaider](http://mindraider.sourceforge.net/) is a 90s Java-based 
@@ -37,7 +37,7 @@ Semantic Web desktop application ([video](https://www.youtube.com/watch?v=Q95ixr
 MindRaider was decently successful project with 100.000+ downloads. However 
 it became morally obsolete and I didn't want to invest my time to deliver new features 
 on top of dying UI and runtime technology. Therefore I decided to start a new project.
-# Coaching Notebook <!-- Metadata: type: Note; created: 2018-03-18 09:13:06; reads: 13; read: 2018-03-18 09:19:34; revision: 8; modified: 2018-03-18 09:19:34; -->
+# Coaching Notebook
 ![Coaching Notebook](History.mf.png)
 
 [CoachingNotebook](http://web.mindforger.com/) is a successor of MindRaider. 
@@ -54,7 +54,7 @@ auto-coaching and outliner. I opensourced CoachingNotebook (w/o outliner)
 on [GitHub](https://github.com/dvorka/coaching-notebook) under Apache license.
 
 Then I decided to return back to the roots.
-# MindForger <!-- Metadata: type: Note; tags: cool; created: 2018-03-18 09:14:07; reads: 8; read: 2018-10-10 18:12:20; revision: 5; modified: 2018-05-10 12:51:32; -->
+# MindForger
 ![MindForger](mindforger.png)
 
 [MindForger](https://github.com/dvorka/mindforger) is desktop
