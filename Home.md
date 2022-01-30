@@ -9,7 +9,7 @@ Where do you keep your **private remarks** like ideas, personal plans, exam prep
 
 * [Getting started](Getting-started)
 * [Installation](Installation)
-* [Features](Features)
+* [User documentation](User-documentation)
 * [Developer documentation](Developer-documentation)
 * [FAQs](FAQs)
 

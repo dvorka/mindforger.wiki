@@ -126,15 +126,16 @@
 <!-- wiki file -->
 **Developer documentation**: 
 
+* Contribute
 * Development environment
-    - Ubuntu development environment
-    - Windows development environment
+    - [Linux development environment](Developer-documentation#linux-development-environment)
+    - [Windows development environment](Developer-documentation#windows-development-environment)
     - macOS development environment
 * Build
     - ... include instructions ...
 * Automation
     - Makefile and build/ directory
-* CI
+* [Continuous Integration (CI)](Developer-documentation#continuous-integration--ci)
     - GitHub actions
     - AppVeyor
     - nightly builds
@@ -148,8 +149,8 @@
     - Localization
     - API reference (dOxygen generated documentation @ www.mindforger.com)
 * Licensing
-    - MindForger license
-    - 3rd party dependencies licenses
+    - [MindForger license](https://github.com/dvorka/mindforger/blob/master/LICENSE)
+    - [3rd party dependencies licenses](https://github.com/dvorka/mindforger/tree/master/licenses)
 * Testing
     - Library unit tests
     - Frontend testing
@@ -160,7 +161,7 @@
 * Conventions and best practices
     - Branching conventions
     - Code format conventions
-* Security policy
+* [Security policy](https://github.com/dvorka/mindforger/blob/master/SECURITY)
 
 <!-- wiki file -->
 **Frequently Asked Questions**
