@@ -1,4 +1,4 @@
-# Documentation <!-- Metadata: type: Outline; created: 2022-01-27 08:45:44; reads: 31; read: 2022-01-30 15:52:17; revision: 31; modified: 2022-01-30 15:52:17; importance: 0/5; urgency: 0/5; -->
+# Table of Contents <!-- Metadata: type: Outline; created: 2022-01-27 08:45:44; reads: 31; read: 2022-01-30 15:52:17; revision: 31; modified: 2022-01-30 15:52:17; importance: 0/5; urgency: 0/5; -->
 
 <!-- Hint: links must NOT have .md extension as with .md is shown source of the page -->
 
