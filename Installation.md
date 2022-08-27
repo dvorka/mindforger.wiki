@@ -21,14 +21,23 @@ Build:
 * [build on Gentoo](#build-on-gentoo)
 * [build on NixOS](#build-on-nixos)
 * [build on WSL](#build-on-wsl)
-
-Docker:
-
 * [build and run container](#build-and-run-in-container)
 
-Tarball:
+Configure:
+
+* [Appearance and themes](#appearance-and-themes)
+* [Custom HTML Preview CSS](#custom-html-preview-css)
+* [Spell check](#spell-check)
+* [Think vs. Sleep mode](#think-vs--sleep-mode)
+* [Releases](#releases)
+
+Package for a new distribution or OS:
 
 * [download tarball](https://github.com/dvorka/mindforger/releases)
+
+Releases:
+
+* [Changelog](#changelog)
 # Install a package
 Install MindForger using a package.
 
