@@ -11,14 +11,19 @@ Where do you keep your **private remarks** like ideas, personal plans, exam prep
 * [Installation](Installation)
 * [User documentation](User-documentation)
 * [Developer documentation](Developer-documentation)
+* [History](History)
 * [FAQs](FAQs)
 
 
 **MindForger** which aims to be human mind inspired personal knowledge management tool:
  
 * **Human mind**
-    * MindForger aims to mimic human mind - **learning**, **recalling**, 
-      **recognition**, **associations**, **forgetting** - in order to achieve
+    * MindForger aims to mimic human mind - 
+    [Learning](User-documentation#learning),
+    [recalling](User-documentation#search),
+    [recognition](User-documentation#recognize-what-matters),
+    [associations](User-documentation#autolinking--associate-as-you-read),
+    [forgetting](User-documentation#forgetting) - in order to achieve
       synergy with your mind to make your searching, reading and writing 
       more productive.
 * **Personal**
@@ -32,10 +37,17 @@ Where do you keep your **private remarks** like ideas, personal plans, exam prep
       and personal machine learning models creation.
 * **Management**	  
     * MindForger starts where editors and search engines end. It thinks as 
-      you search, **browse**, read and write. Once you **find** a remark, MindForger
+      you [search](User-documentation#tays--think-as-you-search),
+      [browse](User-documentation#tayb--think-as-you-browse),
+      [read](User-documentation#tayr--think-as-you-read) and 
+      [write](User-documentation#tayw--think-as-you-write).
+      Once you **find** a remark, MindForger
       brings its associations. As you **browse** notes and **read** them it looks up
       related relevant knowledge in your notebooks. If you **edit** a remark,
-      MindForger brings associations as you **write**. It reminds you about
-      existing content related to the text being written.
+      MindForger brings [associations](User-documentation#tayr--think-as-you-read) as you **write**.
+      It reminds you about existing content related to the text being written.
 * **Tool**
-    * MindForger is a **desktop** application which runs on Linux, macOS and Windows.
+    * MindForger is a **desktop** application which runs on [Linux](Installation#ubuntu),
+      [macOS](Installation#macos) and [Windows](Installation#windows).
+
+**MindForger** has been released on the day of my [42nd](https://en.wikipedia.org/wiki/42_(number)#The_Hitchhiker's_Guide_to_the_Galaxy) birthday to confirm [answer](https://www.youtube.com/watch?v=aboZctrHfK8) to the Ultimate Question of life, the Universe, and Everything, however, the project has longer [history](History).
