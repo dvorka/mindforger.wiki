@@ -1,5 +1,5 @@
 # MindForger Documentation
-![MindForger](./screenshot.tayr.png)
+![MindForger](screenshot.tayr.png)
 
 Are you **drowning** in **information**, but starving for knowledge?
 

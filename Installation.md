@@ -29,15 +29,15 @@ Configure:
 * [Custom HTML Preview CSS](#custom-html-preview-css)
 * [Spell check](#spell-check)
 * [Think vs. Sleep mode](#think-vs--sleep-mode)
-* [Releases](#releases)
 
 Package for a new distribution or OS:
 
 * [download tarball](https://github.com/dvorka/mindforger/releases)
 
-Releases:
+Look up:
 
-* [Changelog](#changelog)
+* [release](#releases)
+* [change](#changelog)
 # Install a package
 Install MindForger using a package.
 
