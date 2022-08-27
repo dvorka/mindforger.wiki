@@ -1212,3 +1212,8 @@ Arguments:
 <!--- example content, how to open it, link it from MD sections at the beginning of doc - list it here, awesome-markdown-repositories/ update and copy paste here, link and encourage to suggest -->
 # Credits
 <!-- link to GH credits in sentence with to who I thank -->
+
+See [MindForger credits](https://github.com/dvorka/mindforger/blob/master/CREDITS) for
+acknowledgments to contributors, researchers, reviewers, testers, supporters, 
+and 3rd party FOSS content authors.
+ 

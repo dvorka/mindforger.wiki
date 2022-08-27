@@ -128,7 +128,7 @@
     - Fonts
     - Spellcheck (Win)
     - AA poller
-* [Credits](https://github.com/dvorka/mindforger/blob/master/CREDITS)
+* [Credits](User-documentation#credits)
 
 <!-- wiki file -->
 **Developer documentation**: 
