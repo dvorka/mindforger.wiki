@@ -161,7 +161,7 @@
 * Implementation
     - Incremental Markdown recursive descent parser
     - Magnets and rubbers: Force-directed Graph
-    - Model View Presenter front-end pattern
+    - [Model View Presenter front-end pattern](Developer-documentation#model-view-presenter)
     - NLP: stemmer, lexicon and bag of words
     - Repository layout specification
     - Outline document format specification (Markdown hosted DSL)
