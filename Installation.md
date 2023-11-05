@@ -118,8 +118,13 @@ sudo apt update
 sudo apt install mindforger
 ```
 ## Debian
-Install MindForger on [Debian](https://www.debian.org/) from **PPA**.
-Add [my PPA](http://www.mindforger.com/debian), trust [GPG key](http://www.mindforger.com/gpgpubkey.txt) and 
+Install MindForger on [Debian](https://www.debian.org/) either by downloading `.deb` or from **PPA**.
+
+Download `.deb` package for your Debian version from:
+
+* [GitHub Releases](https://github.com/dvorka/mindforger/releases) **Assets** section
+
+To install MindForger from the **PPA** add [my PPA](http://www.mindforger.com/debian), trust [GPG key](http://www.mindforger.com/gpgpubkey.txt) and
 install MindForger:
 
 ```bash
@@ -521,7 +526,7 @@ Run MindForger:
 
 See also `mindforger/build/ubuntu/build-all-clean-system.sh`
 ## Build on Debian
-Build MindForger on Debian Stretch or later.
+Build MindForger on Debian 9 (`stretch`) or later.
 
 Install package dependencies:
 
@@ -545,7 +550,7 @@ Build dependencies:
 # build cmark-gfm
 cd mindforger/deps/cmark-gfm
 mkdir build
-cmake -S . -B ./build  # optional step on certain versions
+# OPTIONAL step on certain Debian vesions: cmake -S . -B ./build
 cd build
 cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
 cmake --build .
