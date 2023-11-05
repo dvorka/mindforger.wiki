@@ -526,7 +526,7 @@ Build MindForger on Debian Stretch or later.
 Install package dependencies:
 
 ```sh
-sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools qt5-default ccache
+sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools ccache cmake debhelper
 ```
 
 Get [source code](https://github.com/dvorka/mindforger):
@@ -544,7 +544,9 @@ Build dependencies:
 ```sh
 # build cmark-gfm
 cd mindforger/deps/cmark-gfm
-mkdir build && cd build
+mkdir build
+cmake -S . -B ./build  # optional step on certain versions
+cd build
 cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
 cmake --build .
 ```
