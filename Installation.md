@@ -124,12 +124,16 @@ Download `.deb` package for your Debian version from:
 
 * [GitHub Releases](https://github.com/dvorka/mindforger/releases) **Assets** section
 
-To install MindForger from the **PPA** add [my PPA](http://www.mindforger.com/debian), trust [GPG key](http://www.mindforger.com/gpgpubkey.txt) and
-install MindForger:
+To install MindForger from the **PPA** add [my PPA](http://www.mindforger.com/debian) for **your Debian release** version, trust [GPG key](http://www.mindforger.com/gpgpubkey.txt) and
+install MindForger - follow the instructions described in:
+
+* http://www.mindforger.com/debian-ppa
+
+For example Debian **"bookworm"**:
 
 ```bash
 # add PPA to APT sources:
-sudo bash -c 'echo -e "\ndeb https://www.mindforger.com/debian stretch main" > /etc/apt/sources.list.d/mindforger.list'
+echo "deb http://www.mindforger.com/debian-ppa/bookworm bookworm main" | sudo tee /etc/apt/sources.list.d/mindforger.list
 
 # import PPA's GPG key
 wget -qO - http://www.mindforger.com/gpgpubkey.txt | sudo apt-key add -
@@ -140,8 +144,6 @@ sudo apt update
 # install MindForger
 sudo apt install mindforger
 ```
-
-See also http://www.mindforger.com/debian/
 ## Fedora
 Install MindForger on [Fedora](https://getfedora.org/):
 
