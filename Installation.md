@@ -479,7 +479,7 @@ Build MindForger on Ubuntu 16.04 or later.
 Install package dependencies:
 
 ```sh
-sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools qt5-default ccache
+sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools qt5-default ccache cmake
 ```
 
 Get [source code](https://github.com/dvorka/mindforger):
