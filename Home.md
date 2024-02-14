@@ -19,7 +19,7 @@ Where do you keep your **private remarks** like ideas, personal plans, exam prep
  
 * **Human mind**
     * MindForger aims to mimic human mind - 
-    [Learning](User-documentation#learning),
+    [learning](User-documentation#learning),
     [recalling](User-documentation#search),
     [recognition](User-documentation#recognize-what-matters),
     [associations](User-documentation#autolinking--associate-as-you-read),

@@ -108,23 +108,27 @@ Table of contents:
 * [Credits](#credits)
 
 This document _briefly_ describes key MindForger features.
-# Inspiration
-<!-- google products with NICE documentation and simply copy it, write it as book -->
 # Basics
-This section aims to explain basic MindForger terminology:
+![desktop](user-documentation.basic-concepts-overview.png)
 
-* [Notebook](#document---notebook)
-* [Note](#section---note)
-* [Repository](#mindforger-repository)
-## Notebook
-<!-- Notebook and notebook description (header), DIA diagram -->
-## Note
+MindForger uses the following terminology:
 
-## Repository
+* [Workspace](Getting-started#workspace)
+* [Notebook](Getting-started#notebook)
+* [Note](Getting-started#note)
+
+In short:
+
+* The MindForger [workspace](Getting-started#workspace) is analogous **the desktop** of an office desk.
+    * The MindForger [notebook](Getting-started#notebook) analogous to **a notepad** on the desktop.
+        * A MindForger [note](Getting-started#note) is analogous to **a page with the note** from a **notepad**.
+
+For more details see [Basics](Getting-started.md#basics) section in the [Getting Started](Getting-started) guide.
+
 
 # Notebook editor
 <!-- this Note describes how to use MindForger WITHOUT knowledge of Markdown (which is not mandatory in principle) - starting user documentation with Markdown specification could discourage / scare out potential users ... thus this section will be about Notebooks, Notes and plain text only -->
-## Open Notebook file
+## Open Notebook
 
 ## Outliner
 <!-- add section on outliners history - emphasize that that historical text is not mandatory -->
@@ -157,6 +161,67 @@ rendered preview on the right (MindForger window) or choose:
 
 *  menu `Notebook/Edit` for title section
 *  menu `Note/Edit` for any sub-section
+# Wingman
+[![v](https://img.youtube.com/vi/eyLV5P_Bujs/0.jpg)](https://www.youtube.com/watch?v=eyLV5P_Bujs)
+
+Wingman is a [Large Language Model](https://en.wikipedia.org/wiki/Large_language_model) (LLM) based tool that can be used to:
+
+* summarize
+* explain
+* fix grammar
+* reformulate
+* ...
+
+... text (selected or under the cursor), Notes or Notebooks.
+
+
+## Wingman LLM provider configuration
+Wingman tool uses OpenAI as LLM provider. Therefore the first step is to **generate API key** which will be used by Wingman:
+
+1. open https://platform.openai.com/api-keys
+1. click <kbd>+ Create new secret key</kbd> to **generate** new API key
+   ![i](wingman-openai-gen-key.png)
+1. save the key e.g. in your password manager
+
+
+There are **two** options how to **configure** OpenAI API key in MindForger:
+
+**Option A (safer)** - configure shell environment variable:
+
+1. add API key to your shell configuration:
+    * Linux:
+        * Bash:
+            * Add the following line into your `/home/${USER}/.bashrc`:
+                * `export MINDFORGER_OPENAI_API_KEY="...your API key..."`
+        * Zsh:
+            * Add the following line into your `/home/${USER}/.zshrc`:
+                * `export MINDFORGER_OPENAI_API_KEY="...your API key..."`
+1. start new shell
+1. run MindForger
+    
+**Option B** - set the API key in the MindForger configuration dialog:
+
+1. open menu `Workspace`
+1. choose `Preferences` menu item
+1. select `Wingman` tab in the configuration dialog
+1. paste API key to the edit line in the dialog:
+   ![i](wingman-config-1.png)
+1. click <kbd>OK</kbd> to save **unencrypted** API key to `.mindforger.md` in your home directory
+1. restart MindForger
+1. open `Preferences` dialog to check that OpenAI is selected as the LLM Provider for Wingman
+   ![i](wingman-openai-done.png)
+
+
+## Fix grammar
+
+## Summarize
+
+## Rewrite
+
+## Complete text
+
+## ELI5: Explain like I'm 5
+
 # Markdown editor
 MindForger can be used as a Markdown **editor**.
 

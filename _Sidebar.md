@@ -4,31 +4,39 @@
 <!-- wiki file -->
 **Getting started**:
 
-* How to edit Markdown file?
-* How to open directory with (many) Markdown files?
-* How to open MindForger repository?
-* FAQs
+* [Basics](#basics)
+    * [Workspace](Getting-started#workspace)
+    * [Notebook](Getting-started#notebook)
+    * [Note](Getting-started#note)
+* [Create Workspace](Getting-started#create-workspace)
+    * [Create Notebook](Getting-started#create-notebook)
+        * [Create Note](Getting-started#create-note)
+        * [Edit Note](Getting-started#edit-note)
+        * [Fix Grammar with Wingman](Getting-started#fix-grammar-with-wingman)
+* [Notes Outliner](Getting-started#notes-outliner)
+* [Find Note](Getting-started#find-note)
+* [Delete Notebook](Getting-started#delete-notebook)
+* [Video tutorials](Getting-started#video-tutorials)
+    * Video: [Getting started](https://www.youtube.com/watch?v=PlW2e1X3O-I)
+    * Video: [First steps](https://www.youtube.com/watch?v=UR49y3uNurs)
 
 <!-- wiki file -->
 **About**:
 
-* [Why MindForger?](Getting-started#why-mindforger)
-    - [Unique](Getting-started#unique)
-    - [Inspired by human mind](Getting-started#inspired-by-human-mind)
-    - [Open, free and fast](Getting-started#open--free-and-fast)
+* [Why MindForger?](About#why-mindforger)
+    - [Unique](About#unique)
+    - [Inspired by human mind](About#inspired-by-human-mind)
+    - [Open, free and fast](About#open--free-and-fast)
 * Presentations: 
     - Prezi: [Thinking notebook](https://prezi.com/view/pMJ7bmdpTYDBi7nMKFdU/)
-* Tutorials
-    - Video: [Getting started](https://www.youtube.com/watch?v=PlW2e1X3O-I)
-    - Video: [First steps](https://www.youtube.com/watch?v=UR49y3uNurs)
 * [History](History)
     - [RDF Spiders](History#rdf-spiders)
 	- [MindRaider](History#mindraider)
 	- [Coaching Notebook](History#coaching-notebook)
 	- [MindForger](History#mindforger)
-* [In the news](Getting-started#in-the-news)
-* [Bugs and feature requests](Getting-started#bugs-and-feature-requests)
-* [Community](Getting-started#community)
+* [In the news](About#in-the-news)
+* [Bugs and feature requests](About#bugs-and-feature-requests)
+* [Community](About#community)
 
 <!-- wiki file -->
 **Installation**:
@@ -61,7 +69,7 @@
     - Note
     - Repository
 * Notebook editor
-    - New Notebok
+    - New Notebook
     - Open existing Notebook
     - Edit Notebook and it's description
     - Deprecate Notebook and Limbo
