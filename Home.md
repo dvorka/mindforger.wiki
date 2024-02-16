@@ -1,5 +1,5 @@
 # MindForger Documentation
-![MindForger](screenshot.tayr.png)
+[![MindForger](screenshot.tayr.png)](https://www.youtube.com/playlist?list=PLkTlgXXVRbUDdvysdslnAt_mU15oNPWNS)
 
 Are you **drowning** in **information**, but starving for knowledge?
 
