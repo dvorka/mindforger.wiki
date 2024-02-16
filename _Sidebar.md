@@ -64,18 +64,18 @@
 <!-- wiki file -->
 **User documentation**:
 
-* Basics
-    - Notebook
-    - Note
-    - Repository
-* Notebook editor
+* [Basics](Getting-started#basics)
+    - [Workspace](Getting-started#workspace)
+    - [Notebook](Getting-started#notebook)
+    - [Note](Getting-started#note)
+* [Knowledge manager](User-documentation#knowledge-manager)
     - New Notebook
     - Open existing Notebook
     - Edit Notebook and it's description
     - Deprecate Notebook and Limbo
 * [Wingman](User-documentation#wingman) @ LLM
     * [Wingman LLM provider configuration](User-documentation#wingman-llm-provider-configuration)
-* Markdown editor
+* [Markdown editor](User-documentation#markdown-editor)
     - From Markdown to MindForger
         - Markdown document
         - Document ~ Notebook
@@ -89,58 +89,55 @@
         - `Format` menu
         - Images
         - Links
-        - Math
+        - [Math](User-documentation#math)
         - Diagrams
         - Interesting documents and examples
-    - Live preview
-    - Outlining
-    - Hoisting
+    - [Live preview](User-documentation#live-preview)
+    - [Outlineing](User-documentation#outliner)
     - Spellcheck
 * Markdown IDE
     - Templates
     - Refactoring
     - Cloning
     - Link completion
-* Search
+* [Search](Getting-started#find-note)
     - Find . by .
     - Full text search (scope)
     - Recent
 * Thinking notebook
-    - MindForger repository
+    - [Workspace](Getting-started#workspace)
     - Metadata
         - Tags
         - Statistics (RW)
         - Deadlines
         - Progress
         - Types (thing)
-    - Auto-linking
-    - Think as you read
-    - Think as you write
+    - [Auto-linking](User-documentation#auto-linking)
+    - [Think as you Browse](User-documentation#tayb--think-as-you-browse)
+    - [Think as you Read](User-documentation#tayr--think-as-you-read)
+    - [Think as you Write](User-documentation#tayw--think-as-you-write)
     - Associations
-    - Scopes
+    - [Scopes](User-documentation#scopes)
         - Time-based scopes
         - Tag-based scopes
-    - Knowledge graph navigator
-    - Limbo
+    - [Knowledge graph navigator](User-documentation#knowledge-graph-navigator)
+    - [Limbo](User-documentation#limbo)
 * Study tools
-    - Kanban
-    - Eisenhower matrix
-* Coaching
-    - GROW
+    - [Kanban on Tags](User-documentation#kanban-on-tags)
+    - [Eisenhower matrix](User-documentation#eisenhower-matrix)
+* [Coaching](User-documentation#coaching)
+    - [GROW model](User-documentation#grow-model)
 * Integrations
     - Mobile phone (Git)
-* Machine learning: NLP
-    - CSV export
-        - Tags OHE
+* [Machine learning: NLP](User-documentation#machine-learning--nlp)
+    - [CSV export](User-documentation#csv-export)
+        - [Tags OHE](User-documentation#csv-export)
 * Tooling
-    - Terminal
-    - CLI
+    - [CLI](User-documentation#cli)
 * Configuration
     - Appearance themes
-        - Native with fixed fonts
-        - ...
     - Fonts
-    - Spellcheck (Win)
+    - Spellcheck
     - AA poller
 * [Credits](User-documentation#credits)
 

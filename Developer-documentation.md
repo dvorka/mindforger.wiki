@@ -348,21 +348,10 @@ Source code documentation conventions:
 
 * Use Doxygen syntax in source code comments 
   https://www.cs.cmu.edu/~410/doc/doxygen.html
-# Functional Architecture
-MindForger **functional** architecture.
-## Requirements
-
-## Non-requirements
-
-## Technical non-requirements
-
-## Technical Requirements
-
 # Technical Architecture
 MindForger **technical** architecture.
-## Implementation
-
 ## Library
+
 ### 3rd-party dependencies
 
 #### cmark-gfm
@@ -394,13 +383,17 @@ cmark-gfm versions used:
 * 1.42.0 - ...
     - MindForger used Discount for Markdown rendering priort cmark-gfm
 ### Markdown Recursive Descent Parser
+
 ### NLP: Stemmer, Lexicon, BoW
-### Neural Network
+
 ## GUI
+
 ### Qt
+
 ### Model View Presenter
 ![Image](./developer-documentation.signals.png)
 ### Async UI updates
+
 ### Localization
 Adding a new/updating existing MindForger l10n:
 
@@ -422,6 +415,7 @@ See also:
 * http://doc.qt.io/qt-5/internationalization.html
 * http://doc.qt.io/qt-5/qtlinguist-hellotr-example.html
 ### Force-driven graph
+
 ## Benchmarks
 
 # Formats specification
