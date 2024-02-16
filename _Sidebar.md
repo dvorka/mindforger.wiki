@@ -73,6 +73,8 @@
     - Open existing Notebook
     - Edit Notebook and it's description
     - Deprecate Notebook and Limbo
+* [Wingman](User-documentation#wingman) @ LLM
+    * [Wingman LLM provider configuration](User-documentation#wingman-llm-provider-configuration)
 * Markdown editor
     - From Markdown to MindForger
         - Markdown document

@@ -1,11 +1,8 @@
 Table of contents:
 
 * [Basics](#basics)
-    * [Notebook](#notebook)
-    * [Note](#note)
-    * [Repository](#repository)
 * [Notebook editor](#notebook-editor)
-    * [Open Notebook file](#open-notebook-file)
+    * [Open Notebook](#open-notebook)
     * [Outliner](#outliner)
         * [Promote note](#promote-note)
         * [Demote note](#demote-note)
@@ -17,6 +14,13 @@ Table of contents:
     * [Live Preview](#live-preview)
         * [Live preview](#live-preview)
         * [View and Edit mode](#view-and-edit-mode)
+* [Wingman](#wingman)
+    * [Wingman LLM provider configuration](#wingman-llm-provider-configuration)
+    * [Fix grammar](#fix-grammar)
+    * [Summarize](#summarize)
+    * [Rewrite](#rewrite)
+    * [Complete text](#complete-text)
+    * [ELI5: Explain like I'm 5](#eli5--explain-like-i-m-5)
 * [Markdown editor](#markdown-editor)
     * [Markdown markup](#markdown-markup)
         * [Markdown specification](#markdown-specification)
@@ -88,7 +92,7 @@ Table of contents:
 * [Productivity](#productivity)
     * [Urgency and Importance](#urgency-and-importance)
         * [Eisenhower matrix](#eisenhower-matrix)
-    * [Tag-based aspects](#tag-based-aspects)
+    * [Organizers: tag-based aspects](#organizers--tag-based-aspects)
         * [Eisenhower matrix on tags](#eisenhower-matrix-on-tags)
         * [Kanban on Tags](#kanban-on-tags)
 * [Machine learning: NLP](#machine-learning--nlp)
@@ -103,6 +107,9 @@ Table of contents:
     * [Markdown cheatsheet](#markdown-cheatsheet)
     * [MathJax cheatsheet](#mathjax-cheatsheet)
 * [Keyboard shortcuts](#keyboard-shortcuts)
+    * [Linux keyboard shortcuts](#linux-keyboard-shortcuts)
+    * [macOS keyboard shortcuts](#macos-keyboard-shortcuts)
+    * [Windows keyboard shortcuts](#windows-keyboard-shortcuts)
 * [Command line and man](#command-line-and-man)
 * [Content library](#content-library)
 * [Credits](#credits)
@@ -183,7 +190,6 @@ Wingman tool uses OpenAI as LLM provider. Therefore the first step is to **gener
    ![i](wingman-openai-gen-key.png)
 1. save the key e.g. in your password manager
 
-
 There are **two** options how to **configure** OpenAI API key in MindForger:
 
 **Option A (safer)** - configure shell environment variable:
@@ -215,6 +221,10 @@ There are **two** options how to **configure** OpenAI API key in MindForger:
 ## Fix grammar
 
 ## Summarize
+
+## Translate
+Otto Wichterle byl světově proslulý český vědec a vynálezce, pracující zejména v oblasti makromolekulární organické chemie, mezi jejíž zakladatele patřil. Proslulý je především svými objevy a vynálezy, které vedly k zásadnímu zdokonalení a celosvětovému rozšíření měkkých kontaktních čoček. Tyto výsledky vycházely z jeho původní vědecké práce v oblasti hydrogelů. Wichterle se proslavil též objevem umělého polyamidového vlákna – silonu.
+
 
 ## Rewrite
 
