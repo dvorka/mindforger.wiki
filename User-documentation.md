@@ -700,7 +700,9 @@ expression to image and include it in Markdown.
 ---
 
 💡 edit this Note to see the syntax <br/>
-💡 if math expressions are **not** rendered, then you must **enable** MathJax using menu `Mind/Adapt/Markdown`
+💡 if math expressions are **not** rendered, then you must **enable** MathJax using menu menu `Workspace/Preferences/Viewer/Math support`
+
+
 #### MathJax
 ![i](user-documentation.mathjax.png)
 
@@ -740,8 +742,10 @@ MathJax [cheetsheet](https://math.meta.stackexchange.com/questions/5020/mathjax-
 Limit block:
 
 $$\lim_{x\to 0}$$
-
 ### Diagrams
+MindForger supports [Mermaid](https://github.com/mermaid-js/mermaid) ([cheatsheet](https://github.com/JakeSteam/Mermaid)) to render **diagrams**.
+
+
 Flowchart diagram:
 
 ``` mermaid
@@ -791,7 +795,7 @@ gantt
 ---
 
 💡 edit this Note to see the syntax <br/>
-💡 if math expressions are **not** rendered, then you must **enable** them using menu `Mind/Adapt/Markdown`
+💡 if diagram expressions are **not** rendered, then you must **enable** them using menu `Workspace/Preferences/Viewer/Diagram support`.
 ### Comments
 If you want **line** or **multi-line** comment that 
 is strictly for yourself (readers of the converted 

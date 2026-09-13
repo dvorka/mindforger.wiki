@@ -185,7 +185,9 @@ opi mindforger
 
 
 # Build from source code
-Build MindForger from source code.
+Build MindForger from the source code.
+
+
 ## Build on macOS
 Build MindForger on macOS Sierra 10.12+.
 
@@ -776,13 +778,15 @@ Nightly builds:
 # Configure
 MindForger can be configured either from UI:
 
-* menu `Mind/Adapt`
+* menu `Workspace/Preferences` or `Mind/Adapt`
 
 ... or using configuration file (while MindForger is **NOT** running):
 
 * `~/.mindforger.md`
 
 Review `.mindforger.md` for configuration option details and descriptions.
+
+
 ## Appearance and themes
 
 ### Custom HTML Preview CSS
@@ -803,7 +807,11 @@ You can either use your custom CSS - there is no UI for such change:
 ```
 
 This will ensure that CSS from given path will be loaded by HTML preview since the next time MindForger is started.
-## Spell check
+## Wingman preferences
+See [Wingman LLM provider configuration](User-documentation#wingman-llm-provider-configuration)
+
+
+## Spell check preferences
 MindForger's **spell check** implementation is based on [Hunspell](https://github.com/hunspell/hunspell).
 ### Spell check configuration on Linux
 Install [Hunspell](https://github.com/hunspell/hunspell):
@@ -859,11 +867,12 @@ MindForger can be either in **thinking** or **sleeping** mode:
 
 Switch thinking/sleeping mode based on whether you **need** mind features for the particular
 repository or not - consider performance/CPU consumption vs features trade-off.
-### AA poler
+### AA poler preferences
 
 # Releases
 MindForger [releases](https://github.com/dvorka/mindforger/releases):
-  
+
+* [2.0.0](https://github.com/dvorka/mindforger/releases/tag/2.0.0): LLM (OpenAI), Notebooks tree, Libraries, Web search
 * [1.54.0](https://github.com/dvorka/mindforger/releases/tag/1.53.0): Smart(er) Markdown editor
 * [1.53.0](https://github.com/dvorka/mindforger/releases/tag/1.53.0): Spell check
 * [1.52.0](https://github.com/dvorka/mindforger/releases/tag/1.52.0): Autolinking

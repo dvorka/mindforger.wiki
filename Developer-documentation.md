@@ -69,14 +69,74 @@ Perhaps you may find useful description of my development environment:
 
 For more details see the source code.
 ## Build
-See [build on Ubuntu](Installation#build-on-ubuntu) for how to build MindForger.
+See [build on Ubuntu](Installation#build-on-ubuntu) for how to build MindForger:
+
+```
+make build-dev
+```
 
 **Unit tests** are conducted by the [gtest](https://github.com/google/googletest) framework. Download, build and optionally install this framework before building MindForger unit tests. 
 
 
-* [gtest](https://github.com/google/googletest): Google Test for C++ 
 ## Tests
-MindForger has:
+**Prerequisite**: [Google test framework](https://github.com/google/googletest)
+
+1. Checkout `googletest` and go to the checkout:
+
+```
+cd googletest
+```
+
+2. Create/enter a build directory (skip mkdir if build/ already exists, as it does here):
+
+```
+mkdir -p build
+cd build
+```
+
+3. Configure with CMake (Release build, install prefix /usr/local):
+
+```
+cmake -DCMAKE_BUILD_TYPE=Release ..
+```
+
+4. Build:
+
+```
+make -j$(nproc)
+```
+
+5. Install system-wide (needs root — this copies headers to /usr/local/include/gtest and /usr/local/include/gmock, and libs to /usr/local/lib):
+
+```
+sudo make install
+```
+
+6. Refresh the linker cache (usually not strictly required for static libs, but harmless):
+
+```
+sudo ldconfig
+```
+
+7. Verify the install:
+
+```
+ls /usr/local/include/gtest/gtest.h
+ls /usr/local/lib/libgtest.a /usr/local/lib/libgtest_main.a
+```
+
+8. Set the env vars test-lib-units.sh requires, then run the tests:
+
+```
+export M8R_CPU_CORES=$(nproc)
+export M8R_GIT_PATH=/home/dvorka/p/mindforger/git/mindforger
+cd /home/dvorka/p/mindforger/git/mindforger/build
+make test-lib
+```
+
+---
+
+MindForger **tests**:
 
 * library unit tests
 * frontend GUI tests
