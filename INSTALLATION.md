@@ -1,27 +1,30 @@
 Install:
 
-* [macOS](#macos)
-* [Windows](#windows)
-* [Snap](#snap)
-* [Ubuntu](#ubuntu)
+* [Arch Linux](#arch-linux)
 * [Debian](#debian)
 * [Fedora](#fedora)
+* [Flatpak](#flatpak)
 * [FreeBSD](#freebsd)
-* [Arch Linux](#arch-linux)
+* [macOS](#macos)
 * [NixOS](#nixos-)
 * [openSUSE](#opensuse)
+* [Snap](#snap)
+* [Ubuntu](#ubuntu)
+* [Windows](#windows)
 * [WSL](#wsl)
 
 Build:
 
-* [build on macOS](#build-on-macos)
-* [build on Windows](#build-on-windows)
-* [build on Ubuntu](#build-on-ubuntu)
 * [build on Debian](#build-on-debian)
 * [build on Fedora](#build-on-fedora)
 * [build on Gentoo](#build-on-gentoo)
+* [build on macOS](#build-on-macos)
 * [build on NixOS](#build-on-nixos)
+* [build on Ubuntu](#build-on-ubuntu)
+* [build on Windows](#build-on-windows)
 * [build on WSL](#build-on-wsl)
+* [build Flatpak](#build-flatpak)
+* [build Snap](#build-snap)
 * [build and run container](#build-and-run-in-container)
 
 Configure:
@@ -43,18 +46,222 @@ Look up:
 Install MindForger using a package.
 
 If your operating system or distribution is not listed below, then check [packages repository](https://pkgs.org/search/?q=mindforger]) for Linux and Unix.
+## Arch Linux
+Install MindForger from Arch User Repository (AUR):
+
+* https://aur.archlinux.org/packages/mindforger/
+
+## Debian
+Install MindForger on [Debian](https://www.debian.org/):
+
+* either by downloading `.deb` 
+* or from **PPA**
+
+Download `.deb` package for your Debian version from:
+
+* [GitHub Releases](https://github.com/dvorka/mindforger/releases) **Assets** section
+
+To install MindForger from the **PPA** add [my PPA](https://www.mindforger.com/debian-ppa/) for **your Debian release** version, trust [GPG key](https://www.mindforger.com/gpgpubkey.txt) and
+install MindForger - follow the instructions described in:
+
+* [https://www.mindforger.com/debian-ppa/](https://www.mindforger.com/debian-ppa/)
+
+PPAs for Debian 13 **"trixie"** and Debian 12 **"bookworm"** get new MindForger versions (older Debian releases PPAs are kept, but frozen).
+For example Debian **"bookworm"** (for Debian **"trixie"** replace `bookworm` with `trixie`):
+
+```bash
+# create directory for APT repository keys (if it does not exist)
+sudo install -d -m 0755 /etc/apt/keyrings
+# download MindForger GPG key and store it in the binary format used by APT
+wget -qO- https://www.mindforger.com/gpgpubkey.txt | gpg --dearmor | sudo tee /etc/apt/keyrings/mindforger.gpg > /dev/null
+
+# add PPA to APT sources
+echo "deb [signed-by=/etc/apt/keyrings/mindforger.gpg] https://www.mindforger.com/debian-ppa/bookworm bookworm main" | sudo tee /etc/apt/sources.list.d/mindforger.list
+
+# update sources
+sudo apt update
+
+# install MindForger
+sudo apt install mindforger
+```
+
+Hints:
+
+* `apt-key` used by older versions of these instructions is deprecated and it is not available on Debian **"trixie"**.
+* If `apt update` reports that the signing key *is not bound* or *SHA1 is not considered secure*, download the GPG key again (see above) - its self-signatures were refreshed to SHA-512 in 2026 (the key fingerprint `E3E8 520D E382 0D8C 1A72 4BB7 B72E 4F7F 24AF 591D` did not change).
+## Fedora
+Install MindForger on [Fedora](https://getfedora.org/):
+
+* [download RPM](https://github.com/dvorka/mindforger/releases) from GitHub releases
+
+Install RPM:
+
+```
+sudo dnf install mindforger-MAJOR.MINOR.REVISION.rpm
+```
+
+## Flatpak
+[Flatpak](https://flatpak.org) is a sandboxed package which runs on all major Linux
+distributions. MindForger is distributed as a single-file `.flatpak` **bundle**
+downloadable from the [GitHub Releases](https://github.com/dvorka/mindforger/releases)
+page (it is not a Flathub hosted application).
+
+**Prerequisites**
+
+Install `flatpak` (if it is not installed already):
+
+Ubuntu/Debian:
+
+```sh
+sudo apt update
+sudo apt install flatpak
+```
+
+Fedora:
+
+```sh
+sudo dnf install flatpak
+```
+
+Arch Linux:
+
+```sh
+sudo pacman -S flatpak
+```
+
+openSUSE:
+
+```sh
+sudo zypper install flatpak
+```
+
+See [Flatpak setup](https://flatpak.org/setup/) for other distributions. Log out and
+log in again after the **first** installation of Flatpak so that your desktop picks up
+the applications installed by it.
+
+**Download**
+
+Download `mindforger-<version>.flatpak` from the **Assets** section of the latest:
+
+* [GitHub release](https://github.com/dvorka/mindforger/releases)
+
+**Install**
+
+Install the downloaded bundle for your user (no `root` privileges are needed):
+
+```sh
+# example: mindforger-2.4.0.flatpak
+flatpak install --user ./mindforger-2.4.0.flatpak
+```
+
+The bundle is self-contained - if the `org.kde.Platform` 5.15 runtime it needs is
+missing, then Flatpak offers to download it from [Flathub](https://flathub.org)
+automatically, you do **not** have to configure Flathub first. Should you prefer to add
+the Flathub remote yourself:
+
+```sh
+flatpak remote-add --if-not-exists --user flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+
+Check the installation:
+
+```sh
+flatpak info com.mindforger.MindForger
+```
+
+**Run**
+
+Run MindForger either from the application menu (`MindForger`) or from the command line:
+
+```sh
+flatpak run com.mindforger.MindForger
+```
+
+On the **first** start MindForger creates a copy of the documentation and stencils in
+your home directory (`~/mindforger-repository`) and opens it as the default repository.
+
+**Data storage**
+
+The sandbox is granted access to your home directory, therefore MindForger stores the
+data in the same location as any other MindForger installation - your notebooks are not
+locked inside the Flatpak:
+
+```
+~/mindforger-repository   ... default repository with your Markdown files
+~/.mindforger.md          ... configuration
+```
+
+Markdown repositories on external/mounted media (`/media`, `/run/media`) can be opened
+as well. The sandbox is also granted network access which is used by
+[Wingman](USER_DOCUMENTATION#wingman) LLM providers.
+
+**Upgrade**
+
+A bundle installed from a file has no remote to be upgraded from (`flatpak update`
+refreshes the runtime only). Download the newer `.flatpak` and install it the same way -
+your repository and configuration are kept:
+
+```sh
+flatpak install --user --reinstall ./mindforger-<version>.flatpak
+```
+
+**Uninstall**
+
+```sh
+flatpak uninstall --user com.mindforger.MindForger
+```
+
+`~/mindforger-repository` and `~/.mindforger.md` are **not** removed by the uninstall -
+delete them manually if you want to get rid of them.
+
+
+## FreeBSD
+Install MindForger on [FreeBSD](https://www.freshports.org/deskutils/mindforger):
+
+```
+pkg install deskutils/mindforger
+pkg install mindforger
+```
+
+([port commit](https://cgit.freebsd.org/ports/commit/?id=0c3409cfc37cfce255d0578b13805bf059a3be16))
 ## macOS
 Install MindForger on macOS either using `brew` or by downloading `.dmg`.
 
+MindForger is **not signed nor notarized** by Apple. Therefore macOS Gatekeeper
+blocks its first launch and MindForger is no longer available in the official
+Homebrew cask repository. Follow the steps below to install MindForger and
+allow it to run.
+
 **Homebrew**
 
-Install MindForger using [HomeBrew](https://brew.sh):
+Install MindForger using [Homebrew](https://brew.sh) from the
+[dvorka/mindforger](https://github.com/dvorka/homebrew-mindforger) tap:
 
 ```
-brew install mindforger
+brew install --cask dvorka/mindforger/mindforger
+```
+
+Homebrew removes the quarantine attribute after the installation, so MindForger
+should start without any further steps. Upgrade MindForger by:
+
+```
+brew upgrade --cask mindforger
+```
+
+If you have MindForger installed from the official Homebrew cask repository
+(`brew install mindforger`), then uninstall it first:
+
+```
+brew uninstall --cask mindforger
+brew install --cask dvorka/mindforger/mindforger
 ```
 
 **Disk iMaGe**
+
+MindForger `.dmg` is built for Intel - Apple Silicon Macs run it using
+[Rosetta 2](https://support.apple.com/en-us/102527) which is installed by macOS
+automatically on the first launch (or install it by
+`softwareupdate --install-rosetta --agree-to-license`).
 
 Install MindForger using `.dmg`:
 
@@ -64,9 +271,161 @@ Install `.dmg`:
 
 * Open/mount `.dmg`
 * Drag and drop/copy `mindforger` from `.dmg` to `Applications`
+* Allow MindForger to run - see below
 * Run `MindForger`
 
+**Allow MindForger to run**
+
+When macOS says that _"mindforger" cannot be opened because Apple cannot check
+it for malicious software_ or that _"mindforger" is damaged_, then allow
+MindForger to run using one of the options below.
+
+Option 1 - Terminal (works on all macOS versions):
+
+```
+xattr -dr com.apple.quarantine /Applications/mindforger.app
+```
+
+Option 2 - System Settings (macOS 15 Sequoia and newer):
+
+* Try to run MindForger and close the warning dialog
+* Open **System Settings > Privacy & Security**
+* Scroll down to the **Security** section and click **Open Anyway** next to
+  the message about `mindforger`
+* Confirm by clicking **Open Anyway** and authenticate with your password
+  or Touch ID
+
+Option 3 - Finder (macOS 14 Sonoma and older):
+
+* Open `Applications` in Finder
+* <kbd>Control</kbd>-click (or right-click) `mindforger` and choose **Open**
+* Click **Open** in the warning dialog
+
+Allow MindForger once after every installation (or update) from `.dmg`.
+
 MindForger creates copy of the documentation in your home directory (`~/mindforger-repository`) and opens it as default repository.
+## NixOS
+Install [MindForger package](https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/editors/mindforger) on [NixOS](https://nixos.org/):
+
+```
+nix-env -i mindforger
+```
+## openSUSE
+Install MindForger on [openSUSE](https://www.opensuse.org/):
+
+```
+sudo zypper in opi
+opi mindforger
+```
+
+
+## Snap
+[Snap](https://snapcraft.io/docs) is a self-contained package which runs on all major Linux distros. There are the following MindForger Snap distributions:
+
+* [SnapCraft.io](https://snapcraft.io/mindforger) package which uses strict confinement.
+* **Classic** confinement package downloadable from [GitHub Releases](https://github.com/dvorka/mindforger/releases) page.
+
+Both packages require `snapd` - install it (if it is not installed already) by following
+the official guide for your distribution:
+
+* [Installing snapd](https://snapcraft.io/docs/installing-snapd)
+
+**Downloadable `.snap` package**
+
+The `.snap` package attached to every [GitHub release](https://github.com/dvorka/mindforger/releases)
+uses **classic** confinement. Unlike the strictly confined
+[SnapCraft.io](https://snapcraft.io/mindforger) package it has full access to the host,
+therefore it reads and writes your Markdown files and its configuration exactly like
+the `.deb` or tarball installation does. Classic confinement packages cannot be
+published to the Snap Store - the downloaded `.snap` file is installed directly
+(sideloaded).
+
+**Download**
+
+Download `mindforger_<version>_amd64.snap` from the **Assets** section of the latest:
+
+* [GitHub release](https://github.com/dvorka/mindforger/releases)
+
+**Install**
+
+Install the downloaded package with the `--dangerous` (sideloaded package which is not
+signed by the Snap Store) and `--classic` (classic confinement) flags:
+
+```sh
+# example: mindforger_2.3.0_amd64.snap
+sudo snap install --dangerous --classic ./mindforger_2.3.0_amd64.snap
+```
+
+Check the installation:
+
+```sh
+snap list mindforger
+```
+
+**Run**
+
+Run MindForger either from the application menu (`MindForger`) or from the command line:
+
+```sh
+mindforger
+```
+
+... or:
+
+```sh
+snap run mindforger
+```
+
+On the **first** start MindForger creates a copy of the documentation and stencils in
+your home directory (`~/mindforger-repository`) and opens it as the default repository.
+
+**Data storage**
+
+Classic confinement stores the data in the same location as any other MindForger
+installation - your notebooks are not locked inside the snap:
+
+```
+~/mindforger-repository   ... default repository with your Markdown files
+~/.mindforger.md          ... configuration
+```
+
+The strictly confined [SnapCraft.io](https://snapcraft.io/mindforger) package keeps both
+under `~/snap/mindforger/common/` instead.
+
+**Upgrade**
+
+A sideloaded snap is not refreshed automatically (`snap refresh` has no Snap Store
+revision to upgrade to). Download the newer `.snap` and install it the same way - your
+repository and configuration are kept:
+
+```sh
+sudo snap install --dangerous --classic ./mindforger_<version>_amd64.snap
+```
+
+**Uninstall**
+
+```sh
+sudo snap remove mindforger
+```
+
+`snap remove` deletes the snap and its `~/snap/mindforger` directory -
+`~/mindforger-repository` and `~/.mindforger.md` are **not** touched.
+
+
+## Ubuntu
+Install MindForger from **PPA**.
+Add [my Lauchpad hosted PPA](https://launchpad.net/~ultradvorka/+archive/ubuntu/productivity) and install MindForger:
+
+```
+# add PPA to trusted repositories
+sudo add-apt-repository ppa:ultradvorka/productivity
+
+# update sources
+sudo apt update
+
+# install MindForger
+sudo apt install mindforger
+```
 ## Windows
 Install MindForger using installer.
 
@@ -104,98 +463,161 @@ sudo apt install mindforger
 # run MindForger
 DISPLAY=:0.0 mindforger
 ```
-## Snap
-There are the following Snap distributions:
-
-* [SnapCraft.io](https://snapcraft.io/mindforger) package which uses strict confinement.
-* **Classic** confinement package downloadable from [GitHub Releases](https://github.com/dvorka/mindforger/releases) page.
-
-
-## Ubuntu
-Install MindForger from **PPA**.
-Add [my Lauchpad hosted PPA](https://launchpad.net/~ultradvorka/+archive/ubuntu/productivity) and install MindForger:
-
-```
-# add PPA to trusted repositories
-sudo add-apt-repository ppa:ultradvorka/productivity
-
-# update sources
-sudo apt update
-
-# install MindForger
-sudo apt install mindforger
-```
-## Debian
-Install MindForger on [Debian](https://www.debian.org/) either by downloading `.deb` or from **PPA**.
-
-Download `.deb` package for your Debian version from:
-
-* [GitHub Releases](https://github.com/dvorka/mindforger/releases) **Assets** section
-
-To install MindForger from the **PPA** add [my PPA](http://www.mindforger.com/debian) for **your Debian release** version, trust [GPG key](http://www.mindforger.com/gpgpubkey.txt) and
-install MindForger - follow the instructions described in:
-
-* http://www.mindforger.com/debian-ppa
-
-For example Debian **"bookworm"**:
-
-```bash
-# add PPA to APT sources:
-echo "deb http://www.mindforger.com/debian-ppa/bookworm bookworm main" | sudo tee /etc/apt/sources.list.d/mindforger.list
-
-# import PPA's GPG key
-wget -qO - http://www.mindforger.com/gpgpubkey.txt | sudo apt-key add -
-
-# update sources
-sudo apt update
-
-# install MindForger
-sudo apt install mindforger
-```
-## Fedora
-Install MindForger on [Fedora](https://getfedora.org/):
-
-* [download RPM](https://github.com/dvorka/mindforger/releases) from GitHub releases
-
-Install RPM:
-
-```
-sudo dnf install mindforger-MAJOR.MINOR.REVISION.rpm
-```
-
-## FreeBSD
-Install MindForger on [FreeBSD](https://www.freshports.org/deskutils/mindforger):
-
-```
-pkg install deskutils/mindforger
-pkg install mindforger
-```
-
-([port commit](https://cgit.freebsd.org/ports/commit/?id=0c3409cfc37cfce255d0578b13805bf059a3be16))
-## Arch Linux
-Install MindForger from Arch User Repository (AUR):
-
-* https://aur.archlinux.org/packages/mindforger/
-
-## NixOS
-Install [MindForger package](https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/editors/mindforger) on [NixOS](https://nixos.org/):
-
-```
-nix-env -i mindforger
-```
-## openSUSE
-Install MindForger on [openSUSE](https://www.opensuse.org/):
-
-```
-sudo zypper in opi
-opi mindforger
-```
-
-
 # Build from source code
 Build MindForger from the source code.
 
 
+## Build on Debian
+Build MindForger on Debian 9 (`stretch`) or later.
+
+Install package dependencies:
+
+```sh
+sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools ccache cmake debhelper
+```
+
+Get [source code](https://github.com/dvorka/mindforger):
+
+```
+# clone MindForger repository
+git clone https://github.com/dvorka/mindforger.git
+# update repository sub-modules
+git submodule init
+git submodule update
+```
+
+Build dependencies:
+
+```sh
+# build cmark-gfm
+cd mindforger/deps/cmark-gfm
+mkdir build
+# OPTIONAL step on certain Debian vesions: cmake -S . -B ./build
+cd build
+cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
+cmake --build .
+```
+
+Compile and install from Git repository root directory:
+
+```sh
+qmake -r mindforger.pro
+# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
+make
+sudo make install
+```
+
+Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+
+```
+# clone MindForger documentation repository to home directory (location and directory name matters)
+cd ~
+git clone https://github.com/dvorka/mindforger-repository.git
+```
+
+Run MindForger:
+
+```
+./mindforger
+```
+## Build on Fedora
+Build MindForger on Fedora.
+
+Install package dependencies:
+
+```sh
+sudo dnf install zlib-devel hunspell-devel qt-devel qt5-devel ccache
+```
+
+Get source code:
+
+```sh
+# clone MindForger repository
+git clone https://github.com/dvorka/mindforger.git
+# update repository sub-modules                                            
+git submodule init
+git submodule update
+```
+
+Build dependencies:
+
+```sh
+# build cmark-gfm
+cd mindforger/deps/cmark-gfm
+mkdir build && cd build
+cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
+cmake --build .
+```
+
+Compile and install from Git repository root directory:
+
+```sh
+qmake-qt5 -r mindforger.pro
+# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
+make
+sudo make install
+```
+
+Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+
+```
+# clone MindForger documentation repository to home directory (location and directory name matters)
+cd ~
+git clone https://github.com/dvorka/mindforger-repository.git
+```
+
+Run MindForger:
+
+```
+./mindforger
+```
+## Build on Gentoo
+Build MindForger on [Gentoo](https://www.gentoo.org/):
+
+Install package dependencies.
+
+Get source code:
+
+```sh
+# clone MindForger repository
+git clone https://github.com/dvorka/mindforger.git
+# update repository sub-modules                                            
+git submodule init
+git submodule update
+```
+
+Build dependencies:
+
+```sh
+# build cmark-gfm
+cd mindforger/deps/cmark-gfm
+mkdir build && cd build
+cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
+cmake --build .
+```
+
+Compile and install from Git repository root directory:
+
+```sh
+qmake CONFIG+=mfwebengine -r mindforger.pro
+# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
+make
+sudo make install
+```
+
+Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+
+```
+# clone MindForger documentation repository to home directory (location and directory name matters)
+cd ~
+git clone https://github.com/dvorka/mindforger-repository.git
+```
+
+Run MindForger:
+
+```
+./mindforger
+```
 ## Build on macOS
 Build MindForger on macOS Sierra 10.12+.
 
@@ -325,6 +747,107 @@ Build `.dmg` **distribution**:
 * change to `mindforger/build/macos`
 * run `build/macos/dmg-package-build.sh`
 * check `.dmg` distro created in `mindforger/app/mindforger.dmg`
+## Build on NixOS
+Build MindForger on [Gentoo](https://www.gentoo.org/):
+
+Install package [dependencies](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/editors/mindforger/default.nix).
+
+Get source code:
+
+```sh
+# clone MindForger repository
+git clone https://github.com/dvorka/mindforger.git
+# update repository sub-modules                                            
+git submodule init
+git submodule update
+```
+
+Build dependencies:
+
+```sh
+# build cmark-gfm
+cd mindforger/deps/cmark-gfm
+mkdir build && cd build
+cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
+cmake --build .
+```
+
+Compile and install from Git repository root directory:
+
+```sh
+qmake CONFIG+=mfwebengine -r mindforger.pro
+# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
+make
+sudo make install
+```
+
+Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+
+```
+# clone MindForger documentation repository to home directory (location and directory name matters)
+cd ~
+git clone https://github.com/dvorka/mindforger-repository.git
+```
+
+Run MindForger:
+
+```
+./mindforger
+```
+## Build on Ubuntu
+Build MindForger on Ubuntu 16.04 or later.
+
+Install package dependencies:
+
+```sh
+sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools qt5-default ccache cmake
+```
+
+Get [source code](https://github.com/dvorka/mindforger):
+
+```sh
+# clone MindForger repository
+git clone https://github.com/dvorka/mindforger.git
+# update repository sub-modules
+cd mindforger
+git submodule init
+git submodule update
+```
+
+Build **dependencies**:
+
+```sh
+# build cmark-gfm
+cd mindforger/deps/cmark-gfm
+mkdir build && cd build
+cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
+cmake --build .
+```
+
+**Compile** sources and **install** MindForger from Git repository root directory:
+
+```sh
+qmake -r mindforger.pro
+# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
+make
+sudo make install
+```
+
+Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+
+```sh
+# clone MindForger documentation repository to home directory (location and directory name matters)
+cd ~
+git clone https://github.com/dvorka/mindforger-repository.git
+```
+
+Run MindForger:
+
+```
+./mindforger
+```
+
+See also `mindforger/build/ubuntu/build-all-clean-system.sh`
 ## Build on Windows
 Build MindForger on [Microsoft Windows](https://www.microsoft.com/en-us/windows).
 
@@ -483,257 +1006,133 @@ Run MindForger and start your XServer for Windows (e.g. [Xming](https://sourcefo
 DISPLAY=:0.0 ./mindforger
 ```
 
-## Build on Ubuntu
-Build MindForger on Ubuntu 16.04 or later.
+## Build Flatpak
+Build the downloadable `.flatpak` bundle (see [Flatpak](#flatpak) for installing the
+already built bundle) from `build/flatpak/com.mindforger.MindForger.yaml` - the manifest
+uses `org.kde.Platform` 5.15 for Qt 5.15 and Flathub's shared Qt WebEngine base app.
 
-Install package dependencies:
+**Prerequisites**
+
+Install `flatpak-builder` itself, plus `eu-strip`/`eu-elfcompress` (package `elfutils`)
+and `appstream-compose` - `flatpak-builder` shells out to all three to strip debug info
+and compose AppStream metadata, and none of them come with a plain `flatpak` install:
 
 ```sh
-sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools qt5-default ccache cmake
+sudo apt install flatpak flatpak-builder elfutils appstream-compose
+```
+
+On some distros (e.g. Ubuntu 22.04) the `appstream-compose` package installs its
+binary as `/usr/libexec/appstreamcli-compose` instead of `appstream-compose` on
+`PATH`, which `flatpak-builder` 1.2.x hardcodes the name of - symlink it if so:
+
+```sh
+command -v appstream-compose >/dev/null || \
+    sudo ln -s /usr/libexec/appstreamcli-compose /usr/local/bin/appstream-compose
+```
+
+Install the Flatpak SDK/runtime/base-app pinned by the manifest:
+
+```sh
+flatpak remote-add --if-not-exists --user flathub \
+    https://flathub.org/repo/flathub.flatpakrepo
+flatpak install --user flathub \
+    org.kde.Platform//5.15-24.08 org.kde.Sdk//5.15-24.08 \
+    io.qt.qtwebengine.BaseApp//5.15-24.08
 ```
 
 Get [source code](https://github.com/dvorka/mindforger):
 
 ```sh
-# clone MindForger repository
 git clone https://github.com/dvorka/mindforger.git
-# update repository sub-modules
-cd mindforger
 git submodule init
 git submodule update
 ```
 
-Build **dependencies**:
+**Build**
 
 ```sh
-# build cmark-gfm
-cd mindforger/deps/cmark-gfm
-mkdir build && cd build
-cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
-cmake --build .
+cd mindforger/build
+make distro-flatpak-clean distro-flatpak-build
 ```
 
-**Compile** sources and **install** MindForger from Git repository root directory:
+The bundle is written to `distro/flatpak/mindforger-<version>.flatpak` - show its path
+with:
 
 ```sh
-qmake -r mindforger.pro
-# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
-make
-sudo make install
+make distro-flatpak-path
 ```
 
-Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
+**Install and run locally (optional)**
 
 ```sh
-# clone MindForger documentation repository to home directory (location and directory name matters)
-cd ~
-git clone https://github.com/dvorka/mindforger-repository.git
+make distro-flatpak-install
+make distro-flatpak-run
 ```
 
-Run MindForger:
-
-```
-./mindforger
-```
-
-See also `mindforger/build/ubuntu/build-all-clean-system.sh`
-## Build on Debian
-Build MindForger on Debian 9 (`stretch`) or later.
-
-Install package dependencies:
+Remove the locally installed build:
 
 ```sh
-sudo apt-get install build-essential zlib1g-dev libhunspell-dev libqt5webkit5-dev qttools5-dev-tools ccache cmake debhelper
+make distro-flatpak-remove
 ```
+## Build Snap
+Build the `.snap` package (see [Snap](#snap) for installing an already built package)
+from `build/snap/snapcraft.yaml` - the **strict** manifest, used both for the Snap
+Store package and, via `build/snap/apply-classic.sh`, to derive the **classic**
+manifest for the downloadable GitHub Release package. Never hand-edit a classic
+variant directly.
+
+**Prerequisites**
+
+```sh
+sudo snap install snapcraft --classic
+sudo snap install lxd
+sudo lxd init --auto
+sudo usermod -aG lxd $USER
+```
+
+`snapcraft` builds inside an LXD container, so log out and log in again (or `newgrp
+lxd`) after adding yourself to the `lxd` group for the first time.
 
 Get [source code](https://github.com/dvorka/mindforger):
 
-```
-# clone MindForger repository
+```sh
 git clone https://github.com/dvorka/mindforger.git
-# update repository sub-modules
 git submodule init
 git submodule update
 ```
 
-Build dependencies:
+**Build**
 
 ```sh
-# build cmark-gfm
-cd mindforger/deps/cmark-gfm
-mkdir build
-# OPTIONAL step on certain Debian vesions: cmake -S . -B ./build
-cd build
-cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
-cmake --build .
+cd mindforger/build
+# strict package (Snap Store)
+make distro-snap
+# ... or the classic package (downloadable/sideloaded GitHub Release)
+make distro-snap-classic
 ```
 
-Compile and install from Git repository root directory:
+The packed `mindforger_<version>_amd64.snap` is written to the repository root - show
+its path with:
 
 ```sh
-qmake -r mindforger.pro
-# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
-make
-sudo make install
+make distro-snap-path
 ```
 
-Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
-
-```
-# clone MindForger documentation repository to home directory (location and directory name matters)
-cd ~
-git clone https://github.com/dvorka/mindforger-repository.git
-```
-
-Run MindForger:
-
-```
-./mindforger
-```
-## Build on Fedora
-Build MindForger on Fedora.
-
-Install package dependencies:
+**Install and run locally (optional)**
 
 ```sh
-sudo dnf install zlib-devel hunspell-devel qt-devel qt5-devel ccache
+# strict package
+make distro-snap-install
+# ... or the classic package
+make distro-snap-install-classic
+
+mindforger
 ```
 
-Get source code:
+Remove the locally installed package:
 
 ```sh
-# clone MindForger repository
-git clone https://github.com/dvorka/mindforger.git
-# update repository sub-modules                                            
-git submodule init
-git submodule update
-```
-
-Build dependencies:
-
-```sh
-# build cmark-gfm
-cd mindforger/deps/cmark-gfm
-mkdir build && cd build
-cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
-cmake --build .
-```
-
-Compile and install from Git repository root directory:
-
-```sh
-qmake-qt5 -r mindforger.pro
-# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
-make
-sudo make install
-```
-
-Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
-
-```
-# clone MindForger documentation repository to home directory (location and directory name matters)
-cd ~
-git clone https://github.com/dvorka/mindforger-repository.git
-```
-
-Run MindForger:
-
-```
-./mindforger
-```
-## Build on Gentoo
-Build MindForger on [Gentoo](https://www.gentoo.org/):
-
-Install package dependencies.
-
-Get source code:
-
-```sh
-# clone MindForger repository
-git clone https://github.com/dvorka/mindforger.git
-# update repository sub-modules                                            
-git submodule init
-git submodule update
-```
-
-Build dependencies:
-
-```sh
-# build cmark-gfm
-cd mindforger/deps/cmark-gfm
-mkdir build && cd build
-cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
-cmake --build .
-```
-
-Compile and install from Git repository root directory:
-
-```sh
-qmake CONFIG+=mfwebengine -r mindforger.pro
-# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
-make
-sudo make install
-```
-
-Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
-
-```
-# clone MindForger documentation repository to home directory (location and directory name matters)
-cd ~
-git clone https://github.com/dvorka/mindforger-repository.git
-```
-
-Run MindForger:
-
-```
-./mindforger
-```
-## Build on NixOS
-Build MindForger on [Gentoo](https://www.gentoo.org/):
-
-Install package [dependencies](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/editors/mindforger/default.nix).
-
-Get source code:
-
-```sh
-# clone MindForger repository
-git clone https://github.com/dvorka/mindforger.git
-# update repository sub-modules                                            
-git submodule init
-git submodule update
-```
-
-Build dependencies:
-
-```sh
-# build cmark-gfm
-cd mindforger/deps/cmark-gfm
-mkdir build && cd build
-cmake -DCMARK_TESTS=OFF -DCMARK_SHARED=OFF ..
-cmake --build .
-```
-
-Compile and install from Git repository root directory:
-
-```sh
-qmake CONFIG+=mfwebengine -r mindforger.pro
-# consider speeding up compilation by increasing the number of CPU cores to use e.g. make -j8
-make
-sudo make install
-```
-
-Install [documentation and stencils](https://github.com/dvorka/mindforger-repository):
-
-```
-# clone MindForger documentation repository to home directory (location and directory name matters)
-cd ~
-git clone https://github.com/dvorka/mindforger-repository.git
-```
-
-Run MindForger:
-
-```
-./mindforger
+make distro-snap-remove
 ```
 
 

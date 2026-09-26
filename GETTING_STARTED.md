@@ -20,32 +20,44 @@ Table of contents:
 
 
 # Basics
-![desktop](GETTING_STARTED.basic-concepts-overview.png)
+[![desktop](GETTING_STARTED.basic-animated.png)](https://www.mindforger.com/#basics)
 
-This section aims to explain basic MindForger terminology:
+This section aims to explain MindForger basics:
 
+* [from Note to Notebook shelf](https://www.mindforger.com/#basics) (animation)
+
+MindForger terminology:
+
+* [Notebook shelf](#notebook-shelf) 
 * [Workspace](#workspace)
 * [Notebook](#document---notebook)
 * [Note](#section---note)
 
 In short:
 
-* The MindForger [workspace](#workspace) is analogous **the desktop** of an office desk.
-    * The MindForger [notebook](#notebook) analogous to **a notepad** on the desktop.
-        * A MindForger [note](#note) is analogous to **a page with the note** from a **notepad**.
+* The MindForger [workspace](#workspace) is like **the desktop** of an office desk.
+    * The MindForger [notebook](#notebook) is like **a notepad** on the desktop.
+        * A MindForger [note](#note) is like **a page with the note** from a **notepad**.
+* The MindForger [notebook shelf](#notebook-shelf) is like **a bookshelf** where you put and organize your (note)books.
 
 Let's describe basic terms in more detail.
 
 
+## Notebook shelf
+MindForger **notebook shelf**:
+
+* is where you organize notebooks - for instance work, hobbies, research.
+* imagine taking the notebook from notebook shelf to read it and write to it 
+* stored in a file on the filesystem
 ## Workspace
 ![desktop](GETTING_STARTED.basic-concepts-workspace.png)
 
 MindForger **workspace**:
 
-* ... contains [notebooks](#notebook)
-* ... stored in a directory on the filesystem
-* ... has its own configuration
-* ... might be empty
+* contains [notebooks](#notebook)
+* stored in a directory on the filesystem
+* has its own configuration
+* might be empty
 
 
 ## Notebook

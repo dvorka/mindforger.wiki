@@ -44,7 +44,6 @@
 * [Install](INSTALLATION)
     - [macOS](INSTALLATION#macos)
     - [Windows](INSTALLATION#windows)
-    - [Snap](INSTALLATION#snap)
     - [Ubuntu](INSTALLATION#ubuntu)
     - [Debian](INSTALLATION#debian)
     - [Fedora](INSTALLATION#fedora)

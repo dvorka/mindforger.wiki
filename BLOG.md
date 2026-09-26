@@ -1,5 +1,62 @@
 News and articles about MindForger - one post per [release](RELEASES), newest first.
 
+## MindForger 2.5.0: 3rd generation of associations lookup and visualization, status bar w/ ADLMSTW diodes and new Debian PPA
+
+*2026-09-26* | [release on GitHub](https://github.com/dvorka/mindforger/releases/tag/2.5.0)
+
+![MindForger 2.5.0](BLOG.mindforger-2-5-0.png)
+
+This **minor** [MindForger](https://www.mindforger.com/) release brings rewrite of associations lookup and visualization, new status bar w/ `ADLMSTW` diodes and new Debian PPA:
+
+* **Mind inspired features**
+    * 3rd generation of the Notebook/Notes associations - [Best Matching 25](https://en.wikipedia.org/wiki/Okapi_BM25) based associations algorithm (BM25; evolution of BoW; TF-IDF + normalization which prevents long(er) docs from winning): Notes are matched by whole words (e.g. "art" no longer matches "start"), rare words weigh more than common ones (TF-IDF), long Notes no longer win just because of their length, Notes sharing tags w/ the current Note/Notebook are associated and the associations are computed ~2x faster.
+    * Association score is shown visually as a meter and the precise score is newly shown in the tooltip only.
+* **Status bar**
+    * Status bar indicators ("diodes") in the lower right corner of the main window - a capsule w/ autolinking (A), diagrams (D), live spell check (L), math (M), source code syntax highlighting (S), thinking (T) and Wingman availability (W) segments.
+* **Distributions**
+    * MindForger is newly provided for Debian 13 Trixie in addition to Debian 12 Bookworm (Debian 11 Bullseye, 10 Buster and 9 Stretch PPAs are kept, but frozen) at [https://www.mindforger.com/debian-ppa/](https://www.mindforger.com/debian-ppa/) - see [Debian installation](INSTALLATION.md#debian).
+    * Debian PPA signing key self-signatures were refreshed from SHA-1 to SHA-512 (the key fingerprint is unchanged) as Debian Trixie apt rejects keys w/ SHA-1 self-signatures - please DO re-import the key from [https://www.mindforger.com/gpgpubkey.txt](https://www.mindforger.com/gpgpubkey.txt).
+* **Fixes**
+    * Autolinking, thinking and math are stable enough so that they are newly enabled by default after fresh MindForger installation.
+
+## MindForger 2.4.0: Flatpak
+
+*2026-09-22* | [release on GitHub](https://github.com/dvorka/mindforger/releases/tag/2.4.0)
+
+![MindForger 2.4.0](BLOG.mindforger-2-4-0.png)
+
+This **minor** [MindForger](https://www.mindforger.com/) release brings **Flatpak** distribution:
+
+* **Flatpak**
+    * Install MindForger on any major Linux distribution as a sandboxed single-file `.flatpak` bundle - see [Flatpak installation](INSTALLATION#flatpak).
+
+## MindForger 2.3.0: Notebook shelves, localization to 4 languages, lines sorting, winget packaging, Markdown export, non-ASCII links navigation
+
+*2026-09-22* | [release on GitHub](https://github.com/dvorka/mindforger/releases/tag/2.3.0)
+
+![MindForger 2.3.0](BLOG.mindforger-2-3-0.png)
+
+This **minor** [MindForger](https://www.mindforger.com/) release brings Notebook shelves, localization to 4 languages, lines sorting, winget packaging, Markdown export, non-ASCII links navigation, various fixes and small enhancements:
+
+* **Notebook shelves**
+    * Single notebook tree was rewritten to custom notebook shelves - create as many named notebook shelves for notebooks you want to group as needed and add Notebooks to them explicitly.
+* **Localization**
+    * Czech (`cs_CZ`) localization.
+    * Mandarin Chinese (simplified, `zh_CN`) localization (LLM - not reviewed by native speaker).
+    * Hindi (`hi_IN`) localization (LLM - not reviewed by native speaker).
+    * Spanish (`es_ES`) localization (LLM - not reviewed by native speaker).
+    * Preferences now let you pick the UI language - System default, English, Czech, Spanish or other available translation instead of following the OS locale.
+* **Export**
+    * `Notebook/Export/Markdown` - export a Notebook to a file in Markdown format.
+    * CSV export no longer freezes UI on big repo and/or slow(er) HW as export newly runs in the modal dialog w/ progress bar and it can be cancelled.
+    * CSV export reported success even when the CSV file could not be written and it did not check whether the target CSV file already exists.
+* **Edit**
+    * `Edit/Sort Lines` - sorts the selected lines - or the lines of the block under the cursor - alphabetically.
+    * Improved Emoji insert dialog so that it can be used w/o mouse, emojis can be filtered by name, selected using arrows - which move by the visual rows across the dialog sections - and inserted w/ `Enter` or `Ctrl-[number]` shortcuts.
+    * Changed in-app diagram support configuration from drop-down to checkbox.
+* **Search**
+    * Improved performance of the find Note/Notebook by Name dialog on large repositories - filtering as you type is debounced and no longer reallocates Qt strings per keystroke. The list is newly filtered via a proxy/cache model which fixed a serious lag when using backspace.
+
 ## You & MindForger: a comic
 
 *2026-09-20*

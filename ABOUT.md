@@ -129,7 +129,9 @@ Read about MindForger:
 # Bugs and feature requests
 Share your ideas/suggestions/enhancements or report bugs:
 
-* https://github.com/dvorka/mindforger/issues
+* [https://github.com/dvorka/mindforger/issues](https://github.com/dvorka/mindforger/issues)
+
+
 # Community
 Follow `@mindforger` on:
 
